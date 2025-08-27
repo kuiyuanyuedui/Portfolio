@@ -1,0 +1,95 @@
+.AvatarContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.AvatarImageContainer {
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    border: solid 4px var(--gray-color);
+    background-color: white;
+}
+
+.AvatarImageContainer .avatarImage {
+    transition: opacity 0.3s ease;
+    border-radius: 50%;
+    border: solid 0px transparent;
+}
+
+.avatarHoverImage {
+    display: none;
+    border-radius: 50%;
+    border: solid 0px transparent;
+}
+
+/* Disable hover on mobile */
+@media (min-width: 675px) {
+    .AvatarImageContainer:hover {
+        .avatarImage {
+            display: none;
+        }
+        .avatarHoverImage {
+            display: flex;
+        }
+    }
+}
+
+.AvatarTitle {
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: var(--global-text-color);
+    margin: 0.5rem 0 0.5rem 0;
+}
+
+.AvatarIntro {
+    max-width: 400px;
+    text-align: center;
+    word-break: break-word;
+    font-size: 1.2rem;
+    color: var(--global-text-color);
+    margin: 0 0 4px 0;
+}
+
+.AvatarLinks {
+    display: flex;
+    padding-top: 0.5rem;
+    /* flex-direction: row; */
+}
+
+.AvatarLink {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    padding: 0 4px 0 4px;
+}
+
+.AvatarLink .AvatarLinkIcon {
+    border: solid 2px var(--gray-color);
+    border-radius: 50%;
+    padding: 4px;
+    background-color: var(--gray-color); /* Example background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.AvatarGrayLayer {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: var(--dark-gray-color);
+    border-radius: 50%;
+    opacity: 0;
+}
+
+/* Disable hover on mobile */
+@media (min-width: 675px) {
+    .AvatarLink:hover .AvatarGrayLayer {
+        opacity: 0.4;
+    }
+}

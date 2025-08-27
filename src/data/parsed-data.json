@@ -1,0 +1,4047 @@
+{
+  "nodes": [
+    {
+      "fx": -60.104076400856535,
+      "fy": -60.10407640085654,
+      "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "radius": 70,
+      "ops": {
+        "title": "Frontend Engineer",
+        "color": "yellow"
+      }
+    },
+    {
+      "fx": 91.7629534974615,
+      "fy": -24.58780928473947,
+      "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "radius": 80,
+      "ops": {
+        "title": "AI Engineer",
+        "color": "gray"
+      }
+    },
+    {
+      "fx": -25.88190451025208,
+      "fy": 96.59258262890683,
+      "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "radius": 75,
+      "ops": {
+        "title": "Backend Engineer",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "radius": 15,
+      "ops": {
+        "title": "Lexmind SWE Intern",
+        "color": "red"
+      }
+    },
+    {
+      "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "radius": 15,
+      "ops": {
+        "title": "Aitist SWE Intern",
+        "color": "red"
+      }
+    },
+    {
+      "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "radius": 15,
+      "ops": {
+        "title": "YORG SWE Intern",
+        "color": "red"
+      }
+    },
+    {
+      "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "radius": 15,
+      "ops": {
+        "title": "Gru.ai SWE Intern",
+        "color": "red"
+      }
+    },
+    {
+      "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "radius": 12,
+      "ops": {
+        "title": "Starry Ocean",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "radius": 12,
+      "ops": {
+        "title": "D3 Graph",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "radius": 12,
+      "ops": {
+        "title": "Micro Frontend",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "radius": 12,
+      "ops": {
+        "title": "Sauce",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "radius": 12,
+      "ops": {
+        "title": "Nope",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "radius": 12,
+      "ops": {
+        "title": "Digit Recognition system",
+        "color": "green"
+      }
+    },
+    {
+      "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "radius": 12,
+      "ops": {
+        "title": "Memorize IOS App",
+        "color": "green"
+      }
+    },
+    {
+      "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+      "radius": 7,
+      "ops": {
+        "title": "HTML",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+      "radius": 7,
+      "ops": {
+        "title": "CSS",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-04319167-551c-4a49-ad94-10752cfec620",
+      "radius": 7,
+      "ops": {
+        "title": "JavaScript",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+      "radius": 7,
+      "ops": {
+        "title": "TypeScript",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+      "radius": 7,
+      "ops": {
+        "title": "React",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-5069b813-7d2d-464b-9485-d2ab698a7936",
+      "radius": 7,
+      "ops": {
+        "title": "Micro Frontend",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-598f6e3d-6e74-4c89-b541-371741343b61",
+      "radius": 7,
+      "ops": {
+        "title": "Vue",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-14951718-edd5-44ef-b441-01e7426bf0b0",
+      "radius": 7,
+      "ops": {
+        "title": "Figma",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8",
+      "radius": 7,
+      "ops": {
+        "title": "Canva",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db",
+      "radius": 7,
+      "ops": {
+        "title": "Zustand",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05",
+      "radius": 7,
+      "ops": {
+        "title": "GraphQL",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8",
+      "radius": 7,
+      "ops": {
+        "title": "SASS",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5",
+      "radius": 7,
+      "ops": {
+        "title": "Next.js",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b",
+      "radius": 7,
+      "ops": {
+        "title": "D3.js",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb",
+      "radius": 7,
+      "ops": {
+        "title": "TaiwindCSS",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+      "radius": 7,
+      "ops": {
+        "title": "Webpack",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5",
+      "radius": 7,
+      "ops": {
+        "title": "Storybook",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00",
+      "radius": 7,
+      "ops": {
+        "title": "Jest",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba",
+      "radius": 7,
+      "ops": {
+        "title": "Swift",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5",
+      "radius": 7,
+      "ops": {
+        "title": "SwiftUI",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1",
+      "radius": 7,
+      "ops": {
+        "title": "MVVM",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-fe818226-94c1-4473-93f4-f419bf402887",
+      "radius": 7,
+      "ops": {
+        "title": "IOS",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+      "radius": 7,
+      "ops": {
+        "title": "LLM",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2",
+      "radius": 7,
+      "ops": {
+        "title": "Vector Search",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29",
+      "radius": 7,
+      "ops": {
+        "title": "GenAI",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-afe381a2-e275-45a6-abf0-542f43a3e235",
+      "radius": 7,
+      "ops": {
+        "title": "Fine-tuning",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f",
+      "radius": 7,
+      "ops": {
+        "title": "Deep Learning",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df",
+      "radius": 7,
+      "ops": {
+        "title": "Data Mining",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b",
+      "radius": 7,
+      "ops": {
+        "title": "Machine Learning",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+      "radius": 7,
+      "ops": {
+        "title": "Node.js",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+      "radius": 7,
+      "ops": {
+        "title": "Python",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2",
+      "radius": 7,
+      "ops": {
+        "title": "Pytest",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+      "radius": 7,
+      "ops": {
+        "title": "FastApi",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+      "radius": 7,
+      "ops": {
+        "title": "SQL",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e",
+      "radius": 7,
+      "ops": {
+        "title": "SQLite",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76",
+      "radius": 7,
+      "ops": {
+        "title": "Firestore",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792",
+      "radius": 7,
+      "ops": {
+        "title": "Vitest",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+      "radius": 7,
+      "ops": {
+        "title": "PostgreSQL",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-abd53708-fb21-47ea-b664-2d3f92376141",
+      "radius": 7,
+      "ops": {
+        "title": "Azure",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-9e548be0-4cc4-475a-94c0-858385331798",
+      "radius": 7,
+      "ops": {
+        "title": "AWS S3",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829",
+      "radius": 7,
+      "ops": {
+        "title": "Stripe",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7",
+      "radius": 7,
+      "ops": {
+        "title": "Prisma",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-d234d653-98b7-4da2-9505-773173e4f68c",
+      "radius": 7,
+      "ops": {
+        "title": "Algorithm",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+      "radius": 7,
+      "ops": {
+        "title": "Data Structure",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7",
+      "radius": 7,
+      "ops": {
+        "title": "Math",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c",
+      "radius": 7,
+      "ops": {
+        "title": "Jupyter Notebook",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3",
+      "radius": 7,
+      "ops": {
+        "title": "Google Cloud",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7",
+      "radius": 7,
+      "ops": {
+        "title": "C++",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d",
+      "radius": 7,
+      "ops": {
+        "title": "Computer Vision",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-29a52759-d228-456a-b81c-207ab171dcd2",
+      "radius": 7,
+      "ops": {
+        "title": "PyTorch",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3",
+      "radius": 7,
+      "ops": {
+        "title": "Google Colab",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-39e7cb74-b089-4020-aeb2-22375c653207",
+      "radius": 7,
+      "ops": {
+        "title": "CNN",
+        "color": "blue"
+      }
+    },
+    {
+      "id": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069",
+      "radius": 7,
+      "ops": {
+        "title": "Docker",
+        "color": "green"
+      }
+    },
+    {
+      "id": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f",
+      "radius": 7,
+      "ops": {
+        "title": "Kubernetes",
+        "color": "green"
+      }
+    },
+    {
+      "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+      "radius": 7,
+      "ops": {
+        "title": "CI/CD",
+        "color": "green"
+      }
+    },
+    {
+      "id": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9",
+      "radius": 7,
+      "ops": {
+        "title": "GitHub Actions",
+        "color": "green"
+      }
+    },
+    {
+      "id": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+      "radius": 7,
+      "ops": {
+        "title": "Algorithm TA",
+        "color": "black"
+      }
+    },
+    {
+      "id": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+      "radius": 7,
+      "ops": {
+        "title": "Discrte Math TA",
+        "color": "black"
+      }
+    },
+    {
+      "id": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+      "radius": 7,
+      "ops": {
+        "title": "Data Mining TA",
+        "color": "black"
+      }
+    },
+    {
+      "id": "skill-a2b627b6-a410-4cca-805a-4bd15f56f777",
+      "radius": 7,
+      "ops": {
+        "title": "Three.js",
+        "color": "gray"
+      }
+    },
+    {
+      "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "radius": 7,
+      "ops": {
+        "title": "Northeastern University",
+        "color": "black"
+      }
+    },
+    {
+      "id": "skill-3d157e26-c3e5-414e-bb9e-d489386bb6a5",
+      "radius": 7,
+      "ops": {
+        "title": "Database",
+        "color": "blue"
+      }
+    }
+  ],
+  "links": [
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-04319167-551c-4a49-ad94-10752cfec620"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-5069b813-7d2d-464b-9485-d2ab698a7936"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-598f6e3d-6e74-4c89-b541-371741343b61"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-14951718-edd5-44ef-b441-01e7426bf0b0"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1"
+    },
+    {
+      "source": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "target": "skill-fe818226-94c1-4473-93f4-f419bf402887"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-afe381a2-e275-45a6-abf0-542f43a3e235"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df"
+    },
+    {
+      "source": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "target": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-39885e58-cb69-4776-b90e-e13e769d3c02"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-731f9c29-f569-40f1-a52f-b0673cd89383"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-abd53708-fb21-47ea-b664-2d3f92376141"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-9e548be0-4cc4-475a-94c0-858385331798"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-d234d653-98b7-4da2-9505-773173e4f68c"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-29a52759-d228-456a-b81c-207ab171dcd2"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-39e7cb74-b089-4020-aeb2-22375c653207"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1"
+    },
+    {
+      "source": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "target": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-731f9c29-f569-40f1-a52f-b0673cd89383"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-14951718-edd5-44ef-b441-01e7426bf0b0"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "target": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-abd53708-fb21-47ea-b664-2d3f92376141"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "target": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-39885e58-cb69-4776-b90e-e13e769d3c02"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-afe381a2-e275-45a6-abf0-542f43a3e235"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-9e548be0-4cc4-475a-94c0-858385331798"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-731f9c29-f569-40f1-a52f-b0673cd89383"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "target": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf"
+    },
+    {
+      "source": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+      "target": "skill-d234d653-98b7-4da2-9505-773173e4f68c"
+    },
+    {
+      "source": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+      "target": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba"
+    },
+    {
+      "source": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+      "target": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7"
+    },
+    {
+      "source": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+      "target": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba"
+    },
+    {
+      "source": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+      "target": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c"
+    },
+    {
+      "source": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+      "target": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b"
+    },
+    {
+      "source": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "target": "skill-a2b627b6-a410-4cca-805a-4bd15f56f777"
+    },
+    {
+      "source": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "target": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b"
+    },
+    {
+      "source": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-598f6e3d-6e74-4c89-b541-371741343b61"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-5069b813-7d2d-464b-9485-d2ab698a7936"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-39885e58-cb69-4776-b90e-e13e769d3c02"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-39885e58-cb69-4776-b90e-e13e769d3c02"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709"
+    },
+    {
+      "source": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-29a52759-d228-456a-b81c-207ab171dcd2"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "skill-39e7cb74-b089-4020-aeb2-22375c653207"
+    },
+    {
+      "source": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "target": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba"
+    },
+    {
+      "source": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "target": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5"
+    },
+    {
+      "source": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "target": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1"
+    },
+    {
+      "source": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "target": "skill-fe818226-94c1-4473-93f4-f419bf402887"
+    },
+    {
+      "source": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-d234d653-98b7-4da2-9505-773173e4f68c"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-3d157e26-c3e5-414e-bb9e-d489386bb6a5"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "skill-731f9c29-f569-40f1-a52f-b0673cd89383"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "role-1834420f-7ddd-4c6f-8887-1257694d9e90"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65"
+    },
+    {
+      "source": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "target": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf"
+    }
+  ],
+  "nodesMap": {
+    "role-1834420f-7ddd-4c6f-8887-1257694d9e90": {
+      "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+      "category": "role",
+      "color": "yellow",
+      "title": "Frontend Engineer",
+      "description": "Pixel speaks for me.",
+      "skills": [
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-04319167-551c-4a49-ad94-10752cfec620",
+          "title": "JavaScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-5069b813-7d2d-464b-9485-d2ab698a7936",
+          "title": "Micro Frontend",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-598f6e3d-6e74-4c89-b541-371741343b61",
+          "title": "Vue",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-14951718-edd5-44ef-b441-01e7426bf0b0",
+          "title": "Figma",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8",
+          "title": "Canva",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db",
+          "title": "Zustand",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05",
+          "title": "GraphQL",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8",
+          "title": "SASS",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5",
+          "title": "Next.js",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b",
+          "title": "D3.js",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb",
+          "title": "TaiwindCSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+          "title": "Webpack",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5",
+          "title": "Storybook",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00",
+          "title": "Jest",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba",
+          "title": "Swift",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5",
+          "title": "SwiftUI",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1",
+          "title": "MVVM",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-fe818226-94c1-4473-93f4-f419bf402887",
+          "title": "IOS",
+          "category": "skill",
+          "color": "yellow"
+        }
+      ],
+      "links": [],
+      "date": [],
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+          "title": "Starry Ocean",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+          "title": "D3 Graph",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+          "title": "Memorize IOS App",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-f3020aec-b40f-42c0-b408-3279377e1fdd": {
+      "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+      "category": "skill",
+      "title": "HTML",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+          "title": "Starry Ocean",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+          "title": "D3 Graph",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa": {
+      "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+      "category": "skill",
+      "title": "CSS",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+          "title": "Starry Ocean",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+          "title": "D3 Graph",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-04319167-551c-4a49-ad94-10752cfec620": {
+      "id": "skill-04319167-551c-4a49-ad94-10752cfec620",
+      "category": "skill",
+      "title": "JavaScript",
+      "color": "yellow",
+      "experiences": []
+    },
+    "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389": {
+      "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+      "category": "skill",
+      "title": "TypeScript",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087": {
+      "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+      "category": "skill",
+      "title": "React",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+          "title": "D3 Graph",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-5069b813-7d2d-464b-9485-d2ab698a7936": {
+      "id": "skill-5069b813-7d2d-464b-9485-d2ab698a7936",
+      "category": "skill",
+      "title": "Micro Frontend",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-598f6e3d-6e74-4c89-b541-371741343b61": {
+      "id": "skill-598f6e3d-6e74-4c89-b541-371741343b61",
+      "category": "skill",
+      "title": "Vue",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-14951718-edd5-44ef-b441-01e7426bf0b0": {
+      "id": "skill-14951718-edd5-44ef-b441-01e7426bf0b0",
+      "category": "skill",
+      "title": "Figma",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-19c08758-403b-43dd-b5fa-674c4dd938c8": {
+      "id": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8",
+      "category": "skill",
+      "title": "Canva",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-039aa9a0-53fd-4227-be49-da3eed98f6db": {
+      "id": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db",
+      "category": "skill",
+      "title": "Zustand",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05": {
+      "id": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05",
+      "category": "skill",
+      "title": "GraphQL",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-655b2214-65cc-4590-a744-47d55cbaf9a8": {
+      "id": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8",
+      "category": "skill",
+      "title": "SASS",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5": {
+      "id": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5",
+      "category": "skill",
+      "title": "Next.js",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-6221eab8-143d-4855-a4b3-1419ee614d3b": {
+      "id": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b",
+      "category": "skill",
+      "title": "D3.js",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+          "title": "D3 Graph",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb": {
+      "id": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb",
+      "category": "skill",
+      "title": "TaiwindCSS",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709": {
+      "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+      "category": "skill",
+      "title": "Webpack",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-0abe04b8-b495-45d3-a29e-92782d1832b5": {
+      "id": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5",
+      "category": "skill",
+      "title": "Storybook",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-c977821e-afbf-4377-b69b-d14adb7a1e00": {
+      "id": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00",
+      "category": "skill",
+      "title": "Jest",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba": {
+      "id": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba",
+      "category": "skill",
+      "title": "Swift",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+          "title": "Memorize IOS App",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5": {
+      "id": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5",
+      "category": "skill",
+      "title": "SwiftUI",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+          "title": "Memorize IOS App",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1": {
+      "id": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1",
+      "category": "skill",
+      "title": "MVVM",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+          "title": "Memorize IOS App",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-fe818226-94c1-4473-93f4-f419bf402887": {
+      "id": "skill-fe818226-94c1-4473-93f4-f419bf402887",
+      "category": "skill",
+      "title": "IOS",
+      "color": "yellow",
+      "experiences": [
+        {
+          "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+          "title": "Memorize IOS App",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "role-39faa85a-d44a-48ce-9831-a57f5aef7adf": {
+      "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+      "category": "role",
+      "color": "gray",
+      "title": "AI Engineer",
+      "description": "Help AI to learn, from history :) ",
+      "skills": [
+        {
+          "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+          "title": "LLM",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2",
+          "title": "Vector Search",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29",
+          "title": "GenAI",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-afe381a2-e275-45a6-abf0-542f43a3e235",
+          "title": "Fine-tuning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f",
+          "title": "Deep Learning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df",
+          "title": "Data Mining",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b",
+          "title": "Machine Learning",
+          "category": "skill",
+          "color": "gray"
+        }
+      ],
+      "links": [],
+      "date": [],
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d": {
+      "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+      "category": "skill",
+      "title": "LLM",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2": {
+      "id": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2",
+      "category": "skill",
+      "title": "Vector Search",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-cc46ffe1-1069-480f-a840-7edd980b0c29": {
+      "id": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29",
+      "category": "skill",
+      "title": "GenAI",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-afe381a2-e275-45a6-abf0-542f43a3e235": {
+      "id": "skill-afe381a2-e275-45a6-abf0-542f43a3e235",
+      "category": "skill",
+      "title": "Fine-tuning",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f": {
+      "id": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f",
+      "category": "skill",
+      "title": "Deep Learning",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-e6396b7c-a551-488c-a56e-d9c91f7140df": {
+      "id": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df",
+      "category": "skill",
+      "title": "Data Mining",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b": {
+      "id": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b",
+      "category": "skill",
+      "title": "Machine Learning",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+          "title": "Data Mining TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65": {
+      "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+      "category": "role",
+      "color": "blue",
+      "title": "Backend Engineer",
+      "description": "Solve problems, use code.",
+      "skills": [
+        {
+          "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+          "title": "Node.js",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2",
+          "title": "Pytest",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+          "title": "FastApi",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+          "title": "SQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e",
+          "title": "SQLite",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76",
+          "title": "Firestore",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792",
+          "title": "Vitest",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+          "title": "PostgreSQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-abd53708-fb21-47ea-b664-2d3f92376141",
+          "title": "Azure",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-9e548be0-4cc4-475a-94c0-858385331798",
+          "title": "AWS S3",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829",
+          "title": "Stripe",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7",
+          "title": "Prisma",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-d234d653-98b7-4da2-9505-773173e4f68c",
+          "title": "Algorithm",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+          "title": "Data Structure",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7",
+          "title": "Math",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c",
+          "title": "Jupyter Notebook",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3",
+          "title": "Google Cloud",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7",
+          "title": "C++",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d",
+          "title": "Computer Vision",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-29a52759-d228-456a-b81c-207ab171dcd2",
+          "title": "PyTorch",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3",
+          "title": "Google Colab",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-39e7cb74-b089-4020-aeb2-22375c653207",
+          "title": "CNN",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069",
+          "title": "Docker",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f",
+          "title": "Kubernetes",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+          "title": "CI/CD",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9",
+          "title": "GitHub Actions",
+          "category": "skill",
+          "color": "green"
+        }
+      ],
+      "links": [],
+      "date": [],
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-39885e58-cb69-4776-b90e-e13e769d3c02": {
+      "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+      "category": "skill",
+      "title": "Node.js",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+          "title": "Nope",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4": {
+      "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+      "category": "skill",
+      "title": "Python",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+          "title": "Algorithm TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+          "title": "Discrte Math TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+          "title": "Data Mining TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2": {
+      "id": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2",
+      "category": "skill",
+      "title": "Pytest",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1": {
+      "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+      "category": "skill",
+      "title": "FastApi",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+          "title": "Aitist SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-5f9ce342-8661-441d-8d17-cc3f99396c51": {
+      "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+      "category": "skill",
+      "title": "SQL",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e": {
+      "id": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e",
+      "category": "skill",
+      "title": "SQLite",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76": {
+      "id": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76",
+      "category": "skill",
+      "title": "Firestore",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792": {
+      "id": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792",
+      "category": "skill",
+      "title": "Vitest",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-731f9c29-f569-40f1-a52f-b0673cd89383": {
+      "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+      "category": "skill",
+      "title": "PostgreSQL",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+          "title": "Lexmind SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-abd53708-fb21-47ea-b664-2d3f92376141": {
+      "id": "skill-abd53708-fb21-47ea-b664-2d3f92376141",
+      "category": "skill",
+      "title": "Azure",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-9e548be0-4cc4-475a-94c0-858385331798": {
+      "id": "skill-9e548be0-4cc4-475a-94c0-858385331798",
+      "category": "skill",
+      "title": "AWS S3",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829": {
+      "id": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829",
+      "category": "skill",
+      "title": "Stripe",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+          "title": "YORG SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7": {
+      "id": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7",
+      "category": "skill",
+      "title": "Prisma",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-d234d653-98b7-4da2-9505-773173e4f68c": {
+      "id": "skill-d234d653-98b7-4da2-9505-773173e4f68c",
+      "category": "skill",
+      "title": "Algorithm",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+          "title": "Algorithm TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba": {
+      "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+      "category": "skill",
+      "title": "Data Structure",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+          "title": "Algorithm TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+          "title": "Discrte Math TA",
+          "category": "teaching assistants",
+          "color": "black"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7": {
+      "id": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7",
+      "category": "skill",
+      "title": "Math",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+          "title": "Discrte Math TA",
+          "category": "teaching assistants",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c": {
+      "id": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c",
+      "category": "skill",
+      "title": "Jupyter Notebook",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+          "title": "Data Mining TA",
+          "category": "teaching assistants",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3": {
+      "id": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3",
+      "category": "skill",
+      "title": "Google Cloud",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7": {
+      "id": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7",
+      "category": "skill",
+      "title": "C++",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d": {
+      "id": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d",
+      "category": "skill",
+      "title": "Computer Vision",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    },
+    "skill-29a52759-d228-456a-b81c-207ab171dcd2": {
+      "id": "skill-29a52759-d228-456a-b81c-207ab171dcd2",
+      "category": "skill",
+      "title": "PyTorch",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3": {
+      "id": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3",
+      "category": "skill",
+      "title": "Google Colab",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-39e7cb74-b089-4020-aeb2-22375c653207": {
+      "id": "skill-39e7cb74-b089-4020-aeb2-22375c653207",
+      "category": "skill",
+      "title": "CNN",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+          "title": "Digit Recognition system",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069": {
+      "id": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069",
+      "category": "skill",
+      "title": "Docker",
+      "color": "green",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-1d5355c7-814a-4a05-8e18-f683e69f892f": {
+      "id": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f",
+      "category": "skill",
+      "title": "Kubernetes",
+      "color": "green",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        }
+      ]
+    },
+    "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1": {
+      "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+      "category": "skill",
+      "title": "CI/CD",
+      "color": "green",
+      "experiences": [
+        {
+          "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+          "title": "Gru.ai SWE Intern",
+          "category": "internship",
+          "color": "red"
+        },
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9": {
+      "id": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9",
+      "category": "skill",
+      "title": "GitHub Actions",
+      "color": "green",
+      "experiences": [
+        {
+          "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+          "title": "Micro Frontend",
+          "category": "project",
+          "color": "green"
+        },
+        {
+          "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+          "title": "Sauce",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3": {
+      "id": "internship-d23ee168-fe6f-4a52-ab88-771061cf17d3",
+      "category": "internship",
+      "color": "red",
+      "title": "Lexmind SWE Intern",
+      "description": "Spearheaded the optimization of data serialization and deserialization processes, drove robust unit and integration testing strategies, and crafted specialized React components, streamlining development workflows and enhancing system reliability and efficiency.",
+      "skills": [
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-655b2214-65cc-4590-a744-47d55cbaf9a8",
+          "title": "SASS",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+          "title": "PostgreSQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+          "title": "SQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+          "title": "FastApi",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2",
+          "title": "Pytest",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        }
+      ],
+      "links": [],
+      "date": [
+        "2023-12-15"
+      ]
+    },
+    "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3": {
+      "id": "internship-3c2fbc0e-eef0-4ceb-a907-574f7cee69d3",
+      "category": "internship",
+      "color": "red",
+      "title": "Aitist SWE Intern",
+      "description": "Tech-savvy innovator with a proven track record in propelling startup success from prototype to profitability, adept in React development for sophisticated applications, UI/UX design optimization, and enhancing codebase efficiency through centralized logic and customized API implementations, consistently driving enhanced performance and user satisfaction.",
+      "skills": [
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-14951718-edd5-44ef-b441-01e7426bf0b0",
+          "title": "Figma",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-19c08758-403b-43dd-b5fa-674c4dd938c8",
+          "title": "Canva",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-039aa9a0-53fd-4227-be49-da3eed98f6db",
+          "title": "Zustand",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-a8464ec3-8b34-4204-83fa-7eceb9c09c05",
+          "title": "GraphQL",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+          "title": "FastApi",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+          "title": "LLM",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-cc46ffe1-1069-480f-a840-7edd980b0c29",
+          "title": "GenAI",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        },
+        {
+          "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+          "title": "AI Engineer",
+          "category": "role",
+          "color": "gray"
+        }
+      ],
+      "links": [
+        {
+          "title": "Aitist",
+          "url": "https://www.aitist.ai/"
+        }
+      ],
+      "date": [
+        "2023-09-15"
+      ]
+    },
+    "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e": {
+      "id": "internship-9888ab96-252c-4f9f-ac0f-b4195decfb8e",
+      "category": "internship",
+      "color": "red",
+      "title": "YORG SWE Intern",
+      "description": "Developed and maintained the backend of the YORG platform, including the user authentication system, the user data management system, and the user data analysis system.",
+      "skills": [
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-59c6f7b4-6a5a-426f-ae74-ea280682c4e1",
+          "title": "FastApi",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5b4c6042-c268-48ac-80b9-9f785ee5ed7e",
+          "title": "SQLite",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+          "title": "SQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+          "title": "LLM",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-53b4d93d-671e-49a7-b864-af6a9e2f56d2",
+          "title": "Pytest",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-abd53708-fb21-47ea-b664-2d3f92376141",
+          "title": "Azure",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-fcc5f2ac-3c63-4317-a4b7-cf4207816829",
+          "title": "Stripe",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        },
+        {
+          "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+          "title": "AI Engineer",
+          "category": "role",
+          "color": "gray"
+        }
+      ],
+      "links": [
+        {
+          "title": "YORG",
+          "url": "https://atlasai.dev/"
+        }
+      ],
+      "date": [
+        "2024-04-15"
+      ]
+    },
+    "internship-98e9767a-a190-4e87-a8fe-36406fdee311": {
+      "id": "internship-98e9767a-a190-4e87-a8fe-36406fdee311",
+      "category": "internship",
+      "color": "red",
+      "title": "Gru.ai SWE Intern",
+      "description": "Developed and maintained the backend of the Gru.ai platform, including the user authentication system, the user data management system, and the user data analysis system.",
+      "skills": [
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+          "title": "Node.js",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a8b8ffd2-53b5-4d52-9285-5247b25d0792",
+          "title": "Vitest",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7fe6b81e-ae7f-4cac-87ab-0322c0d59069",
+          "title": "Docker",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-1d5355c7-814a-4a05-8e18-f683e69f892f",
+          "title": "Kubernetes",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-7fd5314c-e4c7-46c4-8d62-e6751c49786d",
+          "title": "LLM",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-afe381a2-e275-45a6-abf0-542f43a3e235",
+          "title": "Fine-tuning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-b0e2ef9e-6ba3-4b72-9093-ce422653b8a2",
+          "title": "Vector Search",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-392bfd9b-3bc3-4b7d-8b05-84e5710e61a5",
+          "title": "Next.js",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b",
+          "title": "D3.js",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-9e548be0-4cc4-475a-94c0-858385331798",
+          "title": "AWS S3",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-2ec7ea7b-a910-4e49-9bea-e7eaaeac5bb7",
+          "title": "Prisma",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+          "title": "PostgreSQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+          "title": "SQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+          "title": "CI/CD",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-b995697d-f8dd-4f6b-a5b9-27cf30cdcedb",
+          "title": "TaiwindCSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+          "title": "Webpack",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        },
+        {
+          "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+          "title": "AI Engineer",
+          "category": "role",
+          "color": "gray"
+        }
+      ],
+      "links": [
+        {
+          "title": "Gru.ai",
+          "url": "https://www.gru.ai/"
+        }
+      ],
+      "date": [
+        "2024-03-15"
+      ]
+    },
+    "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158": {
+      "id": "teaching assistants-b9431a66-dbd4-41a4-a727-9c8712109158",
+      "category": "teaching assistants",
+      "color": "black",
+      "title": "Algorithm TA",
+      "description": "Assisted students with algorithm assignments, graded assignments, and held office hours.",
+      "skills": [
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-d234d653-98b7-4da2-9505-773173e4f68c",
+          "title": "Algorithm",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+          "title": "Data Structure",
+          "category": "skill",
+          "color": "blue"
+        }
+      ],
+      "links": [],
+      "date": [
+        "2023-09-15",
+        "2024-04-15"
+      ]
+    },
+    "teaching assistants-d085d909-aa23-48af-9680-d02541d34949": {
+      "id": "teaching assistants-d085d909-aa23-48af-9680-d02541d34949",
+      "category": "teaching assistants",
+      "color": "black",
+      "title": "Discrte Math TA",
+      "description": "Assisted students with discrete math assignments, graded assignments, and held office hours.",
+      "skills": [
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-7a833b9d-f821-46d1-88d3-e0d0631f0eb7",
+          "title": "Math",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+          "title": "Data Structure",
+          "category": "skill",
+          "color": "blue"
+        }
+      ],
+      "links": [],
+      "date": [
+        "2023-09-15",
+        "2024-04-15"
+      ]
+    },
+    "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2": {
+      "id": "teaching assistants-757fcccc-80c3-4831-89d7-3131c8b7b2a2",
+      "category": "teaching assistants",
+      "color": "black",
+      "title": "Data Mining TA",
+      "description": "Assisted students with data mining assignments, graded assignments, and held office hours.",
+      "skills": [
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-9fab3546-7b91-46c9-9615-81f4a77bb57c",
+          "title": "Jupyter Notebook",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b",
+          "title": "Machine Learning",
+          "category": "skill",
+          "color": "gray"
+        }
+      ],
+      "links": [],
+      "date": [
+        "2023-09-15",
+        "2024-04-15"
+      ]
+    },
+    "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d": {
+      "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+      "category": "project",
+      "color": "green",
+      "title": "Starry Ocean",
+      "description": "Built a Three.js project featuring a mesmerizing starry sky and dynamic ocean simulation.",
+      "skills": [
+        {
+          "id": "skill-a2b627b6-a410-4cca-805a-4bd15f56f777",
+          "title": "Three.js",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "https://github.com/Hui-Hwoo/Stars"
+        }
+      ],
+      "date": []
+    },
+    "skill-a2b627b6-a410-4cca-805a-4bd15f56f777": {
+      "id": "skill-a2b627b6-a410-4cca-805a-4bd15f56f777",
+      "category": "skill",
+      "title": "Three.js",
+      "color": "gray",
+      "experiences": [
+        {
+          "id": "project-75fb76ed-91fc-49f0-8bce-feea8ea9251d",
+          "title": "Starry Ocean",
+          "category": "project",
+          "color": "green"
+        }
+      ]
+    },
+    "project-b7853497-1791-460b-affa-524ae0db11a4": {
+      "id": "project-b7853497-1791-460b-affa-524ae0db11a4",
+      "category": "project",
+      "color": "green",
+      "title": "D3 Graph",
+      "description": "Explore D3.js Force Graph",
+      "skills": [
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-6221eab8-143d-4855-a4b3-1419ee614d3b",
+          "title": "D3.js",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "https://github.com/Hui-Hwoo/D3-Exploration"
+        }
+      ],
+      "date": []
+    },
+    "project-1902a152-810c-48a7-96e6-679e853ffd20": {
+      "id": "project-1902a152-810c-48a7-96e6-679e853ffd20",
+      "category": "project",
+      "color": "green",
+      "title": "Micro Frontend",
+      "description": "Architected a scalable Micro-Frontend application enabling dozens of teams to develop and deploy independently.",
+      "skills": [
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-598f6e3d-6e74-4c89-b541-371741343b61",
+          "title": "Vue",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+          "title": "Webpack",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+          "title": "CI/CD",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9",
+          "title": "GitHub Actions",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-5069b813-7d2d-464b-9485-d2ab698a7936",
+          "title": "Micro Frontend",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "https://github.com/Hui-Hwoo/Micro-Frontend"
+        }
+      ],
+      "date": []
+    },
+    "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124": {
+      "id": "project-4b0f36fa-217d-459a-93d4-8a3f1ef59124",
+      "category": "project",
+      "color": "green",
+      "title": "Sauce",
+      "description": "Created a Sauce-Sharing Web Application utilizing Node, Express, Firestore, and Google Cloud, featuring mobile-responsive design, REST API integration for authentication and data management, and streamlined CI/CD pipeline via GitHub Actions, significantly enhancing deployment efficiency and user engagement.",
+      "skills": [
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+          "title": "Node.js",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5eaa9910-1f2a-4e01-ae7c-5f4953098c76",
+          "title": "Firestore",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-1fafd27c-aba7-4c1e-ae7d-5f6a153472b3",
+          "title": "Google Cloud",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-df0551cd-a5db-42c7-a04e-fea988afa9f1",
+          "title": "CI/CD",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-90b8c11a-315f-41c2-bfa0-d073cfdfb7c9",
+          "title": "GitHub Actions",
+          "category": "skill",
+          "color": "green"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "https://github.com/Hui-Hwoo/Sauce"
+        }
+      ],
+      "date": []
+    },
+    "project-5482ab06-4c20-4239-bd3e-bfe4633916c2": {
+      "id": "project-5482ab06-4c20-4239-bd3e-bfe4633916c2",
+      "category": "project",
+      "color": "green",
+      "title": "Nope",
+      "description": "Delivered a robust Notion-style Component Library utilizing TypeScript, React, Jest, and Storybook, featuring seamless component interaction, rigorous testing with Jest, and comprehensive documentation through Storybook deployment.",
+      "skills": [
+        {
+          "id": "skill-4b05f4c6-6c1d-4cba-94d8-583e4c7ee087",
+          "title": "React",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f5cf3de7-17b7-4d14-abdf-573b25d8b9aa",
+          "title": "CSS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f3020aec-b40f-42c0-b408-3279377e1fdd",
+          "title": "HTML",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-39885e58-cb69-4776-b90e-e13e769d3c02",
+          "title": "Node.js",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-6b2aab91-d39c-4a57-a2e0-2a40048d0389",
+          "title": "TypeScript",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-0abe04b8-b495-45d3-a29e-92782d1832b5",
+          "title": "Storybook",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-c977821e-afbf-4377-b69b-d14adb7a1e00",
+          "title": "Jest",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-127ac685-8fdd-4e85-875c-dd7fde4c7709",
+          "title": "Webpack",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "https://github.com/Hui-Hwoo/Nope"
+        }
+      ],
+      "date": []
+    },
+    "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40": {
+      "id": "project-4bd24d90-c479-42f3-8196-00f2a7c7fd40",
+      "category": "project",
+      "color": "green",
+      "title": "Digit Recognition system",
+      "description": "Led the development and deployment of an Object Recognition system using Deep Networks, achieving a remarkable 99% accuracy rate in handwritten digit detection and recognition leveraging the MNIST dataset, fine-tuning a custom CNN with PyTorch and Torchvision, seamlessly adapting for Greek Letters recognition through transfer learning, and optimizing workflow efficiency with Google Colab's GPU infrastructure.",
+      "skills": [
+        {
+          "id": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7",
+          "title": "C++",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d",
+          "title": "Computer Vision",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f",
+          "title": "Deep Learning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-29a52759-d228-456a-b81c-207ab171dcd2",
+          "title": "PyTorch",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-dbe952d9-bde8-44c9-bf1a-3df68349a0b3",
+          "title": "Google Colab",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-39e7cb74-b089-4020-aeb2-22375c653207",
+          "title": "CNN",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        }
+      ],
+      "links": [
+        {
+          "title": "Report",
+          "url": "https://hui-hwoo.notion.site/Report-5-Recognition-using-Deep-Networks-815475a309bd42fca45d639694efac15"
+        }
+      ],
+      "date": []
+    },
+    "project-6d5b52c8-59ea-419d-9446-6755388bb817": {
+      "id": "project-6d5b52c8-59ea-419d-9446-6755388bb817",
+      "category": "project",
+      "color": "green",
+      "title": "Memorize IOS App",
+      "description": "Developed a sophisticated Memorize iOS App utilizing SwiftUI, MVVM architecture, and Combine framework, featuring dynamic card creation, and user-friendly game interface, significantly enhancing user engagement and retention.",
+      "skills": [
+        {
+          "id": "skill-aaa3085a-5a2d-498c-a78d-803ddd2b2eba",
+          "title": "Swift",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-f022caa9-65ed-4cc2-9691-1207fcc4f5f5",
+          "title": "SwiftUI",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-a5139ba9-6a5b-41da-8868-38ffa14fdbc1",
+          "title": "MVVM",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "skill-fe818226-94c1-4473-93f4-f419bf402887",
+          "title": "IOS",
+          "category": "skill",
+          "color": "yellow"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        }
+      ],
+      "links": [
+        {
+          "title": "Source Code",
+          "url": "hhttps://github.com/Hui-Hwoo/CS193p-Developing-Apps-for-iOS"
+        }
+      ],
+      "date": []
+    },
+    "educations-3893310a-a0e3-49d2-a347-5c3ff438585e": {
+      "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+      "category": "educations",
+      "color": "black",
+      "title": "Northeastern University",
+      "description": "Master of Science in Computer Science",
+      "skills": [
+        {
+          "id": "skill-3d318fe7-dd84-44eb-91c1-8fab408f8cc4",
+          "title": "Python",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-e19b2e9a-f994-49e5-8cdd-3aa6f5624fd7",
+          "title": "C++",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-a7eb617e-0e3a-42ab-a3fe-cdbd62f755ba",
+          "title": "Data Structure",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-d234d653-98b7-4da2-9505-773173e4f68c",
+          "title": "Algorithm",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-0843e21f-3bb5-43c3-aaf4-f45f52f8ba7b",
+          "title": "Machine Learning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-0d1bb677-95fc-4e26-bd85-55d248c87f7f",
+          "title": "Deep Learning",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-e6c2b559-dce7-40e3-a4e3-c99c2dfb964d",
+          "title": "Computer Vision",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-e6396b7c-a551-488c-a56e-d9c91f7140df",
+          "title": "Data Mining",
+          "category": "skill",
+          "color": "gray"
+        },
+        {
+          "id": "skill-3d157e26-c3e5-414e-bb9e-d489386bb6a5",
+          "title": "Database",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-5f9ce342-8661-441d-8d17-cc3f99396c51",
+          "title": "SQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "skill-731f9c29-f569-40f1-a52f-b0673cd89383",
+          "title": "PostgreSQL",
+          "category": "skill",
+          "color": "blue"
+        },
+        {
+          "id": "role-1834420f-7ddd-4c6f-8887-1257694d9e90",
+          "title": "Frontend Engineer",
+          "category": "role",
+          "color": "yellow"
+        },
+        {
+          "id": "role-cd10fcd4-2561-42a3-97fc-dd2f3bd92c65",
+          "title": "Backend Engineer",
+          "category": "role",
+          "color": "blue"
+        },
+        {
+          "id": "role-39faa85a-d44a-48ce-9831-a57f5aef7adf",
+          "title": "AI Engineer",
+          "category": "role",
+          "color": "gray"
+        }
+      ],
+      "links": [],
+      "date": [
+        "2021-01-01",
+        "2021-01-02"
+      ]
+    },
+    "skill-3d157e26-c3e5-414e-bb9e-d489386bb6a5": {
+      "id": "skill-3d157e26-c3e5-414e-bb9e-d489386bb6a5",
+      "category": "skill",
+      "title": "Database",
+      "color": "blue",
+      "experiences": [
+        {
+          "id": "educations-3893310a-a0e3-49d2-a347-5c3ff438585e",
+          "title": "Northeastern University",
+          "category": "educations",
+          "color": "black"
+        }
+      ]
+    }
+  }
+}
